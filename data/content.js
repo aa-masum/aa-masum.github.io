@@ -19,11 +19,11 @@ export const site = {
     // TODO: add your LinkedIn and Google Scholar links here
   ],
 
-   about: [
-    'I am an Electrical and Electronic Engineering graduate from Chittagong University of Engineering & Technology (CUET), Bangladesh, passionate about research and innovation in Robotics, Autonomous Systems, and IoT.',
-    'My research interests include Robotics and Autonomous Systems, Artificial Intelligence and Machine Learning, Multi-Robot Systems and Swarm Robotics, Internet of Things (IoT), and Cyber-Physical Systems. I am particularly interested in intelligent robotics, autonomous navigation, embedded systems, and AI-driven applications.',
-    'During my undergraduate studies, I worked on interdisciplinary engineering projects involving autonomous robotics, IoT-based monitoring, machine learning, and embedded systems. My research experience also includes an undergraduate thesis on neuro-fuzzy-controlled power electronic converters and research on IoT-based food quality monitoring.',
-    'I aspire to pursue a Ph.D. to advance my research expertise and contribute to innovative solutions in intelligent and autonomous technologies.',
+  about: [
+  'I am an Electrical and Electronic Engineering graduate from Chittagong University of Engineering & Technology (CUET), Bangladesh, passionate about research, innovation, and the development of intelligent technologies.',
+  'My research interests include Robotics and Autonomous Systems, Artificial Intelligence and Machine Learning, Multi-Robot Systems and Swarm Robotics, Internet of Things (IoT), and Cyber-Physical Systems. I am particularly interested in intelligent robotics, autonomous navigation, embedded systems, and AI-driven applications.',
+  'During my undergraduate studies, I gained experience working on interdisciplinary engineering projects involving autonomous robotics, IoT-based monitoring, machine learning, and embedded systems. My research experience also includes an undergraduate thesis on neuro-fuzzy-controlled power electronic converters and research on IoT-based food quality monitoring.',
+  'I am driven by a passion for continuous learning, research, and innovation, and aspire to apply my knowledge and technical skills to address real-world engineering challenges, contribute to impactful research, and develop innovative solutions in intelligent and autonomous technologies.',
   ],
 
   // Research interests: add or remove lines freely
@@ -131,6 +131,42 @@ export const featuredVideos = [
 ];
 
 export const projects = [
+
+  {
+  title: 'TidyBot-Sim: Autonomous Cleaning Robot with SLAM and Coverage Planning',
+
+  description: [
+    'A ROS 2 and Gazebo simulation of a compact 34 cm autonomous vacuum cleaning robot designed to clean a two-room house independently. It uses SLAM for environment mapping, A* for lawn-mower coverage planning, and Pure Pursuit for motion control. The robot performs additional cleanup passes to cover missed areas, navigates under tables and desks with its 11.5 cm height, and detects previously unmapped obstacles such as boxes, shoes, and balls.',
+
+    'Tech: ROS 2 Humble, Gazebo, Python, slam_toolbox, RViz2, SDF, Xacro/URDF.'
+  ],
+
+  tags: [ ],
+  href: null,
+  href: 'https://github.com/aa-masum/tidybot-sim-ros2',
+  media: [
+    { type: 'video', src: '/videos/Tinybot-Sim.mp4', caption: '' },
+  ],
+},
+
+
+  {
+  title: 'Reinforcement Learning Navigation for TurtleBot3 with PPO, ROS 2 and Gazebo',
+  description: [
+    'A ROS 2 and Gazebo simulation of a TurtleBot3 Burger that learns to reach a goal while avoiding obstacles. A PPO policy, trained in a custom lightweight Gymnasium environment, reads simplified LiDAR data and the relative goal position, then controls the robot’s linear and angular velocity. It reached 99.2% success on 500 simulated test maps and was then deployed to Gazebo, where it reached both tested goals in a world not used during training. A simple safety rule stops forward motion when an obstacle is too close ahead.',
+    'Tech: ROS 2 Humble, Gazebo Classic, Python, Stable-Baselines3 (PPO), PyTorch, Gymnasium, NumPy.',
+  ],
+  tags: ['Reinforcement Learning', 'ROS 2', 'Gazebo', 'PPO', 'Robotics'],
+  href: 'https://github.com/aa-masum/ugv-rl-navigation',
+  media: [
+     { type: 'video', src: '/videos/rl-navigation.mp4', caption: '' },
+    // { type: 'image', src: '/images/turtlebot3-ppo.jpg', caption: 'Training results' },
+  ],
+},
+
+
+
+
   {
     title: 'IoT Based Automated Waste Disposal System with Integrated pH Monitoring for Drainage Water',
     description: [
@@ -167,22 +203,7 @@ export const projects = [
 
 
 
-{
-  title: 'TidyBot-Sim: Autonomous Cleaning Robot with SLAM and Coverage Planning',
 
-  description: [
-    'A ROS 2 and Gazebo simulation of a compact 34 cm autonomous vacuum cleaning robot designed to clean a two-room house independently. It uses SLAM for environment mapping, A* for lawn-mower coverage planning, and Pure Pursuit for motion control. The robot performs additional cleanup passes to cover missed areas, navigates under tables and desks with its 11.5 cm height, and detects previously unmapped obstacles such as boxes, shoes, and balls.',
-
-    'Tech: ROS 2 Humble, Gazebo, Python, slam_toolbox, RViz2, SDF, Xacro/URDF.'
-  ],
-
-  tags: [ ],
-  href: null,
-  href: 'https://github.com/aa-masum/tidybot-sim-ros2',
-  media: [
-    { type: 'video', src: '/videos/Tinybot-Sim.mp4', caption: '' },
-  ],
-},
 
 
   
